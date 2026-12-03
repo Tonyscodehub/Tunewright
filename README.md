@@ -34,3 +34,7 @@ cargo build --release
 The Windows build lands in `target\release\tunewright.exe`. Pushing to GitHub runs `.github/workflows/build.yml`, which builds the exe on a Windows runner and attaches it to any `v*` tag's release.
 
 Backend tests run against a mock server: `TUNEWRIGHT_MOCK=http://127.0.0.1:8899 cargo test -- --ignored`.
+
+## Licence
+
+MIT. See `LICENSE`.
